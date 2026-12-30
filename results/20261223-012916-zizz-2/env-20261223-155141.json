@@ -1,0 +1,176 @@
+{
+  "started": "2026-12-23T15:51:24+0000",
+  "smoke": false,
+  "host": "zizz-2.local",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M5 Pro",
+  "logical_cpus": 18,
+  "physical_cores": 18,
+  "memory_bytes": 68719476736,
+  "affinity": null,
+  "power": "Now drawing from 'AC Power'",
+  "reads_in_ram": "page cache",
+  "skope": "skope 0.6.0",
+  "skope_commit": "dfcd8d546c24aaeaccd54e7be67cb640f728b7d9",
+  "skope_binary_sha256": "e93c907de34379b12f0a6807a8c8ce5b6eeb46b4c23fd0e2a4c4c17a38ab214b",
+  "rust_toolchain": "1.100.1",
+  "pause_s": 3.0,
+  "sylph": "sylph 1.1.0",
+  "sourmash": "sourmash 4.9.4",
+  "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+  "branchwater": "0.9.15",
+  "badread": "Badread v0.6.0",
+  "badread_commit": "4798eee8f580b7701e0d6b574d73130bc19aeabe",
+  "badread_binary_sha256": "5115dcf66819a9f177575cb5e149c71bf491b71296e4546ac4cb6005f85f4615",
+  "badread_sim_sh_sha256": "5ec262ff316865ef40446ccabcadd4f47673b5d746a8807981c6d2708f638741",
+  "seqkit": "seqkit v2.14.0",
+  "sim_seed": 7,
+  "sample_seed": 11,
+  "deacon": "deacon 0.20.0",
+  "crabz": "crabz cargo:0.10.0",
+  "bench_reads_provenance": {
+    "PROVENANCE.human.json": {
+      "reference": "chm13v2.fa.gz",
+      "reference sha256": "551e9d4d861b954c14ce3ce88e9955b6af36d771cd19681830fdbe47e3559695",
+      "seed": 7,
+      "seqkit": "seqkit v2.14.0",
+      "crabz": "crabz cargo:0.10.0",
+      "badread_sim.sh sha256": "5ec262ff316865ef40446ccabcadd4f47673b5d746a8807981c6d2708f638741",
+      "badread binary sha256": "5115dcf66819a9f177575cb5e149c71bf491b71296e4546ac4cb6005f85f4615",
+      "badread": "Badread v0.6.0",
+      "depth": 4,
+      "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "note 2026-12-23": "badread_sim.sh 06e29c8e -> 5ec262ff: only its crabz version check changed (accepts the Linux bioconda build string). nonion regenerated the rsv set with the new script: uncompressed reads identical (sha256 8a40bec2...)."
+    },
+    "PROVENANCE.legacy-20261218.json": {
+      "badread_sim.sh sha256": "39d48c5be1cedbee2feb51dce3f96f9cf55f7621032e3286b9f8dd4383071aec",
+      "badread binary sha256": "5115dcf66819a9f177575cb5e149c71bf491b71296e4546ac4cb6005f85f4615",
+      "badread": "Badread v0.6.0",
+      "seqkit": "seqkit v2.14.0",
+      "deacon": "deacon 0.20.0",
+      "crabz": "crabz cargo:0.10.0",
+      "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "depth": 10,
+      "seed": 7,
+      "references": {
+        "rsv": {
+          "path": "/Users/bede/Research/git/host-depletion-bench/data/rsviruses17900.fa.gz",
+          "bytes": 166440981
+        },
+        "human": {
+          "path": "/Users/bede/Research/git/deacon/data/chm13v2.fa",
+          "bytes": 3156243558
+        }
+      }
+    },
+    "PROVENANCE.paired.json": {
+      "reference": "rsviruses17900.fa.gz",
+      "reference sha256": "6ba22b3ec54fdf455d5995379f5a53c250edaeb5cff9b1c9f5a7c3ce096b5986",
+      "seed": 7,
+      "seqkit": "seqkit v2.14.0",
+      "crabz": "crabz cargo:0.10.0",
+      "dwgsim": "dwgsim 1.1.14 (bioconda)",
+      "dwgsim args": "-C 10 -1 150 -2 150 -y 0.0 -o 1 -z 1 -F 0.0 -r 0.0 -e 0.01 -E 0.01 -n 150"
+    },
+    "PROVENANCE.rsv.json": {
+      "reference": "rsviruses17900.fa.gz",
+      "reference sha256": "6ba22b3ec54fdf455d5995379f5a53c250edaeb5cff9b1c9f5a7c3ce096b5986",
+      "seed": 7,
+      "seqkit": "seqkit v2.14.0",
+      "crabz": "crabz cargo:0.10.0",
+      "badread_sim.sh sha256": "5ec262ff316865ef40446ccabcadd4f47673b5d746a8807981c6d2708f638741",
+      "badread binary sha256": "5115dcf66819a9f177575cb5e149c71bf491b71296e4546ac4cb6005f85f4615",
+      "badread": "Badread v0.6.0",
+      "depth": 10,
+      "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+      "deacon": "deacon 0.20.0",
+      "note": "simulated 2026-12-18 with badread_sim.sh 39d48c5b (before its IDENTITY option, default unchanged); first record re-simulated with 06e29c8e on 2026-12-22: identical reads",
+      "note 2026-12-23": "badread_sim.sh 06e29c8e -> 5ec262ff: only its crabz version check changed (accepts the Linux bioconda build string). nonion regenerated the rsv set with the new script: uncompressed reads identical (sha256 8a40bec2...)."
+    }
+  },
+  "reps": {
+    "skope": 3,
+    "sylph": 1,
+    "sourmash": 1
+  },
+  "constants": {
+    "threads": [
+      1,
+      2,
+      4,
+      8,
+      12,
+      18
+    ],
+    "other_threads": null,
+    "top_threads": 18,
+    "sourmash_threads": [
+      1,
+      18
+    ],
+    "c": 23,
+    "memory_gbp": [
+      1,
+      5,
+      10
+    ],
+    "sweep_exponents": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "sourmash_timeout": 900
+  },
+  "inputs": {
+    "work/reads/rsviruses17900.badread.fasta": {
+      "bytes": 5573007983,
+      "sha256": "8d9b4a08bedd032d4e9d1f0d1a4bc2683d60c1fc9d458546da570b642b872999"
+    },
+    "work/reads/rsviruses17900.badread.fastq": {
+      "bytes": 10950194866,
+      "sha256": "8a40bec21d6756227ead09800ed4005bc51f38585326b3752ad041113444c4b2"
+    },
+    "work/reads/rsviruses17900.badread.fastq.gz": {
+      "bytes": 5665483880,
+      "sha256": "c9fe8102de0687ad5b999f6592e135689a577a7a6fd2b8a57db6899f66b61106"
+    },
+    "work/reads/rsviruses17900.badread.cbq": {
+      "bytes": 4425552571,
+      "sha256": "2e5583fd683b50e0a4d573a928d686374ae97529cf16aed8ff3c12403ea4fc78"
+    },
+    "work/reads/rsviruses17900.dwgsim.r1.fastq.gz": {
+      "bytes": 2281488681,
+      "sha256": "5f0401e36c192d797425a9780847693c919f3722d9d609f0844b0762694764c0"
+    },
+    "work/reads/rsviruses17900.dwgsim.r2.fastq.gz": {
+      "bytes": 2281525728,
+      "sha256": "f4a9c1f5dc3ba2304549aeeb698beb4f9685df8fe28634994a5456e35282396d"
+    },
+    "data/zmrp21.viruses.fa": {
+      "bytes": 313899,
+      "sha256": "1376e47c0a8b57f499800a1cf34e63b8d69b34ee3674501c707fff2bc005f594"
+    },
+    "inputs/rsviruses17900.fa.gz": {
+      "bytes": 166440981,
+      "sha256": "6ba22b3ec54fdf455d5995379f5a53c250edaeb5cff9b1c9f5a7c3ce096b5986"
+    },
+    "inputs/chm13v2.fa.gz": {
+      "bytes": 964399510,
+      "sha256": "551e9d4d861b954c14ce3ce88e9955b6af36d771cd19681830fdbe47e3559695"
+    },
+    "work/reads/chm13v2.badread.d4.fastq.zst": {
+      "bytes": 13035080325,
+      "sha256": "dfabed2de2e3bbd8cd79607ed4cb61ecf887d863c3761e9c79d0f2cbb9a83f27"
+    }
+  },
+  "argv": [
+    "--out",
+    "../results/20261223-012916-zizz-2",
+    "--tools",
+    "sylph",
+    "threads"
+  ]
+}

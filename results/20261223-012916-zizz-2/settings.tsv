@@ -1,0 +1,19 @@
+setting	c	min_spacing	threads	rep	bases	wall_s	cpu_s	rss_mb	gbp_per_s
+skope (default)			1	1	5310377752	11.553	11.54	12.6	0.4597
+skope (default)			1	2	5310377752	11.472	11.46	12.6	0.4629
+skope (default)			1	3	5310377752	11.461	11.45	12.6	0.4633
+sylph -c 23, no spacing (main figures)	23	0	1	1	5310377752	11.796	11.77	582.5	0.4502
+sylph -c 18 --min-spacing 5	18	5	1	1	5310377752	13.048	13.03	1154.9	0.407
+sylph -c 13 --min-spacing 10	13	10	1	1	5310377752	14.975	14.94	1154.0	0.3546
+sylph-min-spacing: sylph -c 8 --min-spacing 15	8	15	1	1	5310377752	18.509	18.48	2296.0	0.2869
+sylph default (-c 200 --min-spacing 30)	200	30	1	1	5310377752	7.513	7.5	76.5	0.7068
+sylph -c 23, no spacing (main figures)	23	0	1	2	5310377752	11.518	11.5	584.5	0.4611
+sylph -c 18 --min-spacing 5	18	5	1	2	5310377752	12.587	12.57	1154.1	0.4219
+sylph -c 13 --min-spacing 10	13	10	1	2	5310377752	14.265	14.24	1152.9	0.3723
+sylph-min-spacing: sylph -c 8 --min-spacing 15	8	15	1	2	5310377752	18.068	18.05	2295.2	0.2939
+sylph default (-c 200 --min-spacing 30)	200	30	1	2	5310377752	7.296	7.28	76.0	0.7278
+sylph -c 23, no spacing (main figures)	23	0	1	3	5310377752	11.34	11.32	583.9	0.4683
+sylph -c 18 --min-spacing 5	18	5	1	3	5310377752	12.595	12.57	1155.1	0.4216
+sylph -c 13 --min-spacing 10	13	10	1	3	5310377752	14.721	14.69	1155.9	0.3607
+sylph-min-spacing: sylph -c 8 --min-spacing 15	8	15	1	3	5310377752	18.413	18.38	2296.6	0.2884
+sylph default (-c 200 --min-spacing 30)	200	30	1	3	5310377752	7.414	7.4	76.6	0.7163

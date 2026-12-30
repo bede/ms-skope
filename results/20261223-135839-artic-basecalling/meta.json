@@ -1,0 +1,56 @@
+{
+ "sim": {
+  "depth": 17087.196,
+  "rsv_fastq_bases": 5360868458,
+  "on_target_bases": 5310377752,
+  "off_target_bases": 5314031881,
+  "on_target_sha256": "6ad1658824750b955431aa1ffde200223dfb98e647cdeabc9cb2bf00140708ac",
+  "off_target_sha256": "4b90bd3523236acd3003ea50b23fe44a81f580160e2801f887a32aa00ac23789"
+ },
+ "seconds": {
+  "sim": 95,
+  "formats": 1026,
+  "threads+skope": 197,
+  "sweep+skope": 184,
+  "memory+skope": 109,
+  "human+skope": 56,
+  "settings+skope": 33,
+  "threads+sylph,sylph_ms": 67,
+  "sweep+sylph,sylph_ms": 88,
+  "memory+sylph,sylph_ms": 235,
+  "human+sylph,sylph_ms": 64,
+  "settings+sylph,sylph_ms": 257
+ },
+ "fastq_zst": {
+  "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+  "args": "-T0 (default level 3)",
+  "bytes": 4243739091,
+  "sha256": "90923438e32b85973cb403fc198b7a380a1753d96990c9831462c8ab12edade6"
+ },
+ "format_bases": {
+  "fasta": 5360868458,
+  "fastq": 5360868458,
+  "fastq.gz": 5360868458,
+  "fastq.zst": 5360868458,
+  "cbq": 5360868458,
+  "paired fastq.gz": 5379383400
+ },
+ "memory_subsets": {
+  "1": {
+   "bases": 1000819116,
+   "sha256": "232ba086b560c370af988af371433c6bb3bd1ceec56af0b1e387cc5463a4ec10"
+  },
+  "5": {
+   "bases": 5002518231,
+   "sha256": "abc8c747b7de98570429471308f283b68eecd67dbbfce41d817f3444f9e73a7d"
+  },
+  "10": {
+   "bases": 9998122764,
+   "sha256": "9a3a6e77f0bcd967887b9cf317639ae6443bf1bca5c6efecb52ddb3da68b3be2"
+  }
+ },
+ "merged": {
+  "rows_from": "20261223-135839-artic-basecalling",
+  "other_tools_rows_from": "superseded-20261223-103535-artic-basecalling-rssfloor"
+ }
+}

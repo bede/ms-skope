@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+/.venv/
+/env/
+/inputs/
+/tools/
+/work/
+/data/*.fa
+/figures-paper/
+/results/*
+!/results/20261223-012916-zizz-2/
+!/results/20261223-135839-artic-basecalling/
+*.log

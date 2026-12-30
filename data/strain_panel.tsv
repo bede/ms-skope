@@ -1,0 +1,11 @@
+role	accession	mash_ani	dnadiff_ani	aligned_pct_F	aligned_pct_self	length	description
+F	NZ_CP070148.1	100.0	100.0	100.0	100.0	5032882	NZ_CP070148.1 Escherichia coli strain FDAARGOS_1297 chromosome, complete genome
+S1	NZ_CP069501.1	97.3739	97.547	83.7545	85.36	4927392	NZ_CP069501.1 Escherichia coli strain FDAARGOS_1268 chromosome, complete genome
+S2	NZ_CP069583.1	98.4316	98.6407	89.1081	86.3962	5213760	NZ_CP069583.1 Escherichia coli strain FDAARGOS_1265 chromosome, complete genome
+S3	NZ_CP069500.1	99.1046	99.1156	94.6263	93.7601	5112099	NZ_CP069500.1 Escherichia coli strain FDAARGOS_1258 chromosome, complete genome
+S4	NZ_CP070115.1	99.7014	99.8335	96.2241	95.335	5105031	NZ_CP070115.1 Escherichia coli strain FDAARGOS_1298 chromosome, complete genome
+S5	NZ_CP070066.1	99.8714	99.9792	96.0878	98.9551	4876119	NZ_CP070066.1 Escherichia coli strain FDAARGOS_1296 chromosome, complete genome
+S6	NZ_CP069890.1	99.9626	99.9817	99.2816	99.5683	5028114	NZ_CP069890.1 Escherichia coli strain FDAARGOS_1295 chromosome, complete genome
+S7	NZ_CP069978.1	99.917	99.9862	99.0056	97.9927	5071446	NZ_CP069978.1 Escherichia coli strain FDAARGOS_1299 chromosome, complete genome
+S8	NZ_CP070045.1	99.9038	99.9849	99.7239	96.7084	5205669	NZ_CP070045.1 Escherichia coli strain FDAARGOS_1303 chromosome, complete genome
+H	CP077294.1	99.7332	99.8513	96.1814	95.9426	5044147	CP077294.1 Escherichia coli strain FDAARGOS 1386 chromosome, complete genome
